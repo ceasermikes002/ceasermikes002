@@ -46,7 +46,7 @@ I'm comfortable across multiple languages, frameworks, and technologies, allowin
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,cpp,cs,nextjs,react,nodejs,nestjs,express,tailwind,graphql,prisma,postgres,mongodb,sqlite,redis,docker,aws,gcp,terraform,git,github,vercel,postman,figma,vscode,flutter,dart,solidity" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,go,rust,cs,nextjs,nodejs,nestjs,prisma,postgres,mongodb,redis,docker,aws,gcp,terraform,postman,figma,flutter,dart,solidity" />
 </p>
 
 
